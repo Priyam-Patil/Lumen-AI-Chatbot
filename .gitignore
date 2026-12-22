@@ -1,0 +1,8 @@
+node_modules
+.next
+.next-verification
+out
+.env*
+!.env.example
+.DS_Store
+*.tsbuildinfo
